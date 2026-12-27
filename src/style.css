@@ -388,7 +388,8 @@ section{position:relative}
 .foot-cols a{display:block;padding:.3rem 0;color:var(--ink-80);transition:transform var(--hover),color var(--hover)}
 .foot-cols a:hover{transform:translateX(3px);color:var(--ink)}
 .foot-cols .lede{font-family:var(--f-display);font-size:2.25rem;line-height:1;letter-spacing:-.02em;max-width:24rem;margin:0}
-.giant{font-family:var(--f-display);font-size:13.5vw;line-height:.8;letter-spacing:-.045em;text-align:center;margin:6rem 0 2.5rem;white-space:nowrap}
+.giant{font-family:var(--f-display);font-size:13.5vw;line-height:.8;letter-spacing:-.045em;text-align:center;margin:6rem 0 .75rem;white-space:nowrap}
+.giant-sub{text-align:center;letter-spacing:.38em;color:var(--ink-60);margin:0 0 2.5rem}
 .giant .u{--rise:.5em;--blur:20px}
 .giant .stop{color:var(--gilt)}
 .foot-bar{display:flex;justify-content:space-between;gap:1rem;padding-top:1.5rem;border-top:1px solid var(--rule);color:var(--ink-60)}
@@ -447,7 +448,8 @@ section{position:relative}
   .foot{padding:5rem var(--gutter) 1.5rem}
   .foot-cols{grid-template-columns:1fr 1fr;gap:2.5rem 1.5rem}
   .foot-cols>div:first-child{grid-column:1/-1}
-  .giant{margin:4rem 0 1.5rem}
+  .giant{margin:4rem 0 .6rem}
+  .giant-sub{margin-bottom:1.5rem}
   .foot-bar{flex-direction:column}
 }
 .h2.h2-xl{font-size:5.25rem}
