@@ -1,6 +1,6 @@
 import { brandImages } from './brand-images.js';
 import { showcaseVideo } from './showcase-video.js';
-const _v=document.getElementById('vid'); if(_v){_v.src=showcaseVideo;}
+const _v=document.getElementById('vid'); if(_v){_v.muted=true;_v.loop=true;_v.autoplay=true;_v.src=showcaseVideo;_v.play().catch(()=>{});}
 document.querySelectorAll('[data-brand-img]').forEach((el,i)=>{el.src=brandImages[i]});
 import * as THREE from 'three';
 import Lenis from 'lenis';
