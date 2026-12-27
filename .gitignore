@@ -1,0 +1,17 @@
+/node_modules/
+/dist/
+/.vercel/
+.DS_Store
+*.log
+
+# Raw source mirror folders (already consolidated into public/ and src/)
+/_DataURI/
+/api.fontshare.com/
+/cdn.fontshare.com/
+/cdn.jsdelivr.net/
+/fonts.googleapis.com/
+/fonts.gstatic.com/
+/unpkg.com/
+/www.vividsites.app/
+/assets/
+/fonts/
