@@ -140,7 +140,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .links a.on{background:var(--ink);color:var(--paper)}
 .nav.night .links a.on{background:var(--cream);color:var(--night)}
 .nav .act{position:absolute;right:var(--gutter)}
-@media (max-width:767.98px){.links{display:none}.brand span{display:none}.brand b{font-size:1.3rem}.nav>*{top:1rem}.nav .act .lab .lg{display:none}.nav .act{padding-left:.85rem;gap:.55rem}}
+@media (max-width:767.98px){.links{display:none}.brand span{display:none}.brand b{font-size:1.05rem;white-space:nowrap}.brand{max-width:48vw}.nav>*{top:1rem}.nav .act .lab .lg{display:none}.nav .act{padding-left:.85rem;gap:.55rem}}
 .nav .act .lab .sm{display:none}
 @media (max-width:767.98px){.nav .act .lab .sm{display:inline}}
 /* phone menu: a ring beside the fitting pill and a full-screen panel of the same links */
