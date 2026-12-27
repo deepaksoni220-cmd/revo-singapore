@@ -512,7 +512,7 @@ subs.add(dt => { if (!beltVisible) return; if (!drag) beltS.step(dt); layoutBelt
   m.innerHTML = seq + seq + seq;
   let x = 0, w = 0, mv = false; new IntersectionObserver(es => es.forEach(e => mv = e.isIntersecting)).observe(m);
   let lastY = 0;
-  subs.add(dt => { if (!mv && !RM) return; w = w || m.scrollWidth / 3; const y = lenis ? lenis.scroll : scrollY; const v = y - lastY; lastY = y; x -= (RM ? 0 : 22 * dt) + v * .35; x = ((x % w) - w) % w; m.style.transform = `translate3d(${x.toFixed(1)}px,0,0)`; });
+  subs.add(dt => { if (!mv && !RM) return; w = w || m.scrollWidth / 3; const y = lenis ? lenis.scroll : scrollY; const v = y - lastY; lastY = y; x -= (RM ? 0 : 22 * dt) + v * .35; x = ((x % w) - w) % w;  });
 }
 
 /* ═════════════ ATELIER plates — clip wipe, inner zoom, parallax, spotlight tilt ═════════════ */

@@ -282,7 +282,7 @@ section{position:relative}
 
 /* MARQUEE — scroll-linked (speeds .005/.0038) */
 .marq{padding:3rem 0 3.5rem;overflow:hidden;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.marq .mrow{display:flex;white-space:nowrap;will-change:transform}
+.marq .mrow{display:flex;white-space:nowrap;will-change:transform;width:max-content;animation:marqmove 28s linear infinite}@keyframes marqmove{to{transform:translateX(-33.333%)}}
 .marq span{font-family:var(--f-display);font-style:italic;font-size:8.5rem;line-height:.95;letter-spacing:-.03em;padding-right:3rem;display:inline-flex;align-items:center;gap:3rem}
 .marq span svg{width:4.2rem;height:4.2rem;color:var(--gilt);flex:none}
 
