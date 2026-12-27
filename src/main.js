@@ -267,13 +267,13 @@ function layoutFigure() {
   if (port) { fw = W * 1.62; fh = fw / IMG_AR; if (fh > H * .78) { fh = H * .78; fw = fh * IMG_AR; } }
   else { fh = H * .985; fw = fh * IMG_AR; if (fw > W * .98) { fw = W * .98; fh = fw / IMG_AR; } }
   figRect = { w: fw, h: fh, x: (W - fw) / 2 + (port ? W * .07 : 0), y: H - fh };
-  // wordmark: fit width, set its top so the arch of the wings frames it
-  const stack = W / H < .62;
+  // wordmark: always keep on a single line, scaled to fit viewport width
+  const stack = false;
   wm.classList.toggle('stack', stack);
-  const lines = stack ? $$('.m2', wm) : [$('.m1', wm)];
+  const lines = [$('.m1', wm)];
   wm.style.setProperty('--wm-size', '100px');
   const wmax = Math.max(...lines.map(l => l.getBoundingClientRect().width)) || 300;
-  const size = 100 * (W * (stack ? .9 : .955)) / wmax;
+  const size = 100 * (W * (port ? .92 : .955)) / wmax;
   wm.style.setProperty('--wm-size', size.toFixed(1) + 'px');
   wm.style.setProperty('--wm-top', (port ? H * .145 : Math.max(figRect.y + fh * .07, H * .085)).toFixed(1) + 'px');
   requestAnimationFrame(() => {
