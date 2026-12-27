@@ -509,7 +509,7 @@ subs.add(dt => { if (!beltVisible) return; if (!drag) beltS.step(dt); layoutBelt
 { const m = $('#marq'), ray = `<svg viewBox="-12 -12 24 24" fill="none" stroke="currentColor" stroke-width=".8">${Array.from({ length: 16 }, (_, i) => { const a = i / 16 * Math.PI * 2, r = i % 2 ? 6.5 : 11; return `<line x1="${(Math.cos(a) * 3).toFixed(2)}" y1="${(Math.sin(a) * 3).toFixed(2)}" x2="${(Math.cos(a) * r).toFixed(2)}" y2="${(Math.sin(a) * r).toFixed(2)}"/>`; }).join('')}</svg>`;
   const words = ['Music', 'Acting', 'Hosting', 'Dancing', 'Musical Instruments', 'Brand Talent'];
   const seq = words.map(w => `<span>${w}${ray}</span>`).join('');
-  m.innerHTML = seq + seq + seq;
+  if(!m.innerHTML.trim()) m.innerHTML = seq + seq + seq;
   let x = 0, w = 0, mv = false; new IntersectionObserver(es => es.forEach(e => mv = e.isIntersecting)).observe(m);
   let lastY = 0;
   subs.add(dt => { if (!mv && !RM) return; w = w || m.scrollWidth / 3; const y = lenis ? lenis.scroll : scrollY; const v = y - lastY; lastY = y; x -= (RM ? 0 : 22 * dt) + v * .35; x = ((x % w) - w) % w;  });
