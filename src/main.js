@@ -1,3 +1,5 @@
+import { brandImages } from './brand-images.js';
+document.querySelectorAll('[data-brand-img]').forEach((el,i)=>{el.src=brandImages[i]});
 import * as THREE from 'three';
 import Lenis from 'lenis';
 
