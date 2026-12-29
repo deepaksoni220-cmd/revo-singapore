@@ -8,7 +8,7 @@ export default function middleware(req) {
       const idx = decoded.indexOf(':');
       const username = decoded.slice(0, idx);
       const password = decoded.slice(idx + 1);
-      if (username === 'admin' && password === 'digideepak') return;
+      if (username === 'admin' && password === process.env.REVO_PASSWORD) return;
     }
   }
   return new Response('Password required', {
