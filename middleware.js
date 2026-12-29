@@ -5,8 +5,10 @@ export default function middleware(req) {
     const [scheme, encoded] = auth.split(' ');
     if (scheme === 'Basic' && encoded) {
       const decoded = atob(encoded);
-      const password = decoded.slice(decoded.indexOf(':') + 1);
-      if (password === 'digideepak') return;
+      const idx = decoded.indexOf(':');
+      const username = decoded.slice(0, idx);
+      const password = decoded.slice(idx + 1);
+      if (username === 'admin' && password === 'digideepak') return;
     }
   }
   return new Response('Password required', {
